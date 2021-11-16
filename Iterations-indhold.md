@@ -1,4 +1,4 @@
-Her er vores logbøger efter vi er blevet færdig med en iteration 
+Her er vores plan for hvad iterationerne skal indeholde 
 
 ## Iteration 1 
 
