@@ -12,6 +12,6 @@ Her er vores papir skitser af hvordan programmet vil se ud
 
 
 
-## Skite 3 
+## Skitse 3 
 
 //Billedeteskt\\
