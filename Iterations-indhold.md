@@ -11,7 +11,12 @@ Iterations formål er at vi skal have lavet hele kreations funktionen til prøve
 Hvis vi opnår det vil vi have lavet user story 3 færdig. 
 
 ## Iteration 3 
+I den her iteration vil vi få lavet system som gør at elever kan se tildelte test fra lærer, dertil vil vi også laver systemet som gør at eleverne kan besvar deres tildelte test og deres resultater bliver sendt ind i SQL og bliver gemt så det senere kan blive sendt tilbage for at se alle resultater samlet. 
 
+Hvis vi opnår det vil vi have laver user story 4 færdig.
 
 
 ## Iteration 4 
+I den her iteration vil vi lave vores resultat system til lærende og eleverne, det betyder altså at vi vil lave en funktion som gør at lærende kan se besvarede test og deres enkelte elevers resultater og hvilke opgaver der er blevet lavet flest fejl på. Vi vil også gøre så lærende her kan sammenligne test så de kan se hvilke fremskridt eleverne har lavet. 
+
+Hvis vi opnår det vil vi have lavet alle user stories.
