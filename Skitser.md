@@ -16,3 +16,11 @@ Her er vores papir skitser af hvordan programmet vil se ud
 ![](https://github.com/AndyDickie/Mini-eksamsprojekt-/blob/main/Sk%C3%A6rmbillede%203%20.png)
 
 //Billedeteskt\\
+
+## Skitse 4 
+
+
+## Skitse 5 
+
+
+## Skitse 6 
