@@ -36,4 +36,4 @@ Her er vores papir skitser af hvordan programmet vil se ud
 ![](https://github.com/AndyDickie/Mini-eksamsprojekt-/blob/main/Sk%C3%A6rmbillede%209%20.png)
 
 ## Skitse 10  
-![](https://github.com/AndyDickie/Mini-eksamsprojekt-/blob/main/Sk%C3%A6rmbillede%210%20.png)
+![](https://github.com/AndyDickie/Mini-eksamsprojekt-/blob/main/Sk%C3%A6rmbillede%2010%20.png)
