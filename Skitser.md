@@ -22,6 +22,7 @@ Her har læren altså trykket på en af de færdige resultater, og kan se result
 
 ## Skitse 5 
 ![](https://github.com/AndyDickie/Mini-eksamsprojekt-/blob/main/Sk%C3%A6rmbillede%205%20.png)
+
 Her kan læren så se de overordnede resultater for hvert enkle elev, hvis læren så vil se præcis hvilke svar eleverne har fået forkerte kan læren trykke på den enkelte elev og kommer derved videre til næste skitse
 ## Skitse 6 
 ![](https://github.com/AndyDickie/Mini-eksamsprojekt-/blob/main/Sk%C3%A6rmbillede%206%20.png)
